@@ -1,0 +1,8 @@
+<?php
+return [
+    'twilio_sid' => 'ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',
+    'twilio_token' => 'your_auth_token',
+    'twilio_from' => '+1234567890',
+    'dev_otp_bypass' => true,
+    'dev_otp_code' => '123456',
+];

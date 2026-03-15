@@ -1,0 +1,10 @@
+# Local config (Twilio secrets)
+includes/config.local.php
+# Database and uploads
+data/
+uploads/avatars/*
+uploads/chat/*
+uploads/groups/*
+!uploads/avatars/.gitkeep
+!uploads/chat/.gitkeep
+!uploads/groups/.gitkeep
